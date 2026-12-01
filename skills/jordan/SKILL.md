@@ -239,7 +239,10 @@ the PR's own commits start, so only those move.
   the next, since each PR's new base is the head just pushed.
 - **Conflicts:** use `resolving-merge-conflicts`, keeping the PR's side where it builds on the merged
   slice.
-- **CI:** hand-dispatch CI on any PR whose base isn't the trunk.
+- **CI:** a restack needs no hand-dispatched CI. The PR's own checks run on the push, and the full
+  run happens where the repo's conventions put it. Dispatch by hand only for a PR that gets no check
+  run at all (a workflow that filters its pull-request trigger on the trunk), once, per
+  `implement-as-stack`.
 - **Re-review:** request the reviewer again only when the PR's own diff changed. Compare patch-ids
   (verbatim, per step 2), not heads.
 

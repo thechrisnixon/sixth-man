@@ -81,8 +81,8 @@ the pull requests to the ticket.
 
 Confirm a check run exists on each pull request. A workflow whose pull-request trigger filters on
 the base branch (`branches: [main]`) runs nothing for a slice whose base is another slice; the
-lasting fix is to drop that filter, and until then dispatch the workflow on that branch by hand and
-say so on the pull request.
+lasting fix is to drop that filter, and until then dispatch the workflow on that branch by hand,
+once and not after every push, and say so on the pull request.
 
 Only a **merge commit** keeps a merged slice's commits identical, so that the forge retargets the
 slice above with nothing to restack. A squash merge, and on GitHub a rebase-and-merge too, gives

@@ -14,7 +14,7 @@ idea was **adapted** (written here in our own words), along with its licence.
 
 | Source | Licence | What it shaped |
 |---|---|---|
-| [obra/superpowers](https://github.com/obra/superpowers) `receiving-code-review` | MIT | `ship`'s verify step: check findings against the code rather than the reviewer's framing, push back with evidence, and escalate only when a fix would reverse one of the human's decisions. |
+| [obra/superpowers](https://github.com/obra/superpowers) `receiving-code-review` | MIT | `jordan`'s verify step: check findings against the code rather than the reviewer's framing, push back with evidence, and escalate only when a fix would reverse one of the human's decisions. |
 | [obra/superpowers](https://github.com/obra/superpowers) `requesting-code-review` | MIT | Running self-review in a fresh context rather than the author's session. |
 | [obra/superpowers](https://github.com/obra/superpowers) `subagent-driven-development` | MIT | `implement-as-stack`'s decision log of judgement calls. |
 | [trailofbits/skills](https://github.com/trailofbits/skills) `pr-improver` | CC BY-SA 4.0 | The idea of stopping a review loop on "no critical or major findings" rather than "no comments". No text was copied. |
@@ -23,7 +23,7 @@ idea was **adapted** (written here in our own words), along with its licence.
 
 ## Optional companions (not included)
 
-`ship` names these skills and works better with them installed. They aren't bundled here; get them
+`jordan` names these skills and works better with them installed. They aren't bundled here; get them
 from their own repositories, under their own licences.
 
 | Skill | Source | Licence |

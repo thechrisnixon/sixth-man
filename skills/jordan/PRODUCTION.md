@@ -1,6 +1,6 @@
 # Production
 
-What `ship` does after the merge. The human approves every deploy, flag change, and data write;
+What `jordan` does after the merge. The human approves every deploy, flag change, and data write;
 your job is to make each one a single, verified action.
 
 ## Deploy order

@@ -1,6 +1,6 @@
 # Coordinating several agents
 
-When `ship` fans out across agents (one per ticket, slice, or PR), these rules keep them from
+When `jordan` fans out across agents (one per ticket, slice, or PR), these rules keep them from
 colliding. The coordinator holds the merge order and assigns one dedicated shipping agent per stack
 to consume watcher events and drive review, CI, and advancement. Each worker holds one lane.
 

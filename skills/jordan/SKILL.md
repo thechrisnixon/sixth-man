@@ -1,9 +1,9 @@
 ---
-name: ship
+name: jordan
 description: "Take a ticket from spec to production: build it as a stack of small pull requests, drive each through the AI reviewer and your own self-review until clean, split any PR that won't converge, keep the stack restacked and green as PRs merge, then verify the rollout live. Use when the user says to ship, land, or take a ticket to production, when a stack of open pull requests needs babysitting through review, CI, and merges, or when merged work still needs deploying and verifying."
 ---
 
-# Ship
+# Jordan
 
 One ticket in, verified in production out. `implement-as-stack` produces the stack; this skill owns
 everything after it: the **review loop**, **splitting** what won't converge, keeping the stack

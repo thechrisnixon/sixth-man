@@ -16,19 +16,22 @@ in what was written and make sense of it.
 
 | Skill | What it does |
 |---|---|
-| [`ship`](skills/ship/SKILL.md) | Takes a ticket from a stack of small pull requests to production: an AI-reviewer loop gated on the head commit, a self-review before every push, splitting pull requests whose review won't converge, advancing the stack as pull requests merge, and a verified rollout. Includes a pull-request watcher script. |
+| [`jordan`](skills/jordan/SKILL.md) | Takes a ticket from a stack of small pull requests to production: an AI-reviewer loop gated on the head commit, a self-review before every push, splitting pull requests whose review won't converge, advancing the stack as pull requests merge, and a verified rollout. Includes a pull-request watcher script. |
 | [`implement-as-stack`](skills/implement-as-stack/SKILL.md) | Builds a ticket test-first, then carves it into a stack of small, dependency-ordered pull requests, each reviewable in under twenty minutes with its riskiest concern in a slice of its own. |
 | [`code-review`](skills/code-review/SKILL.md) | A deep self-review of a diff: risk triage, review angles routed by what the diff touches, and adversarial verification of each finding before it is reported. |
 | [`verification-before-completion`](skills/verification-before-completion/SKILL.md) | Vendored unmodified from [obra/superpowers](https://github.com/obra/superpowers): run the command that proves a claim before making it. |
 
-`ship` also names a few optional companions from [mattpocock/skills](https://github.com/mattpocock/skills)
+`jordan` was called `ship` before 0.2.0. Claude Code now has a built-in `/ship`, which shadows a
+skill of that name.
+
+`jordan` also names a few optional companions from [mattpocock/skills](https://github.com/mattpocock/skills)
 (`tdd`, `implement`, `resolving-merge-conflicts`, `diagnosing-bugs`) and
 [trailofbits/skills](https://github.com/trailofbits/skills) (`differential-review`). They are worth
 installing alongside, but each step also says how to proceed without them.
 
-## How `ship` works
+## How `jordan` works
 
-`implement-as-stack` builds the ticket and splits it into small pull requests. From there, `ship`
+`implement-as-stack` builds the ticket and splits it into small pull requests. From there, `jordan`
 drives each one through review. A review only counts when it ran on the pull request's current head
 commit, because agents will otherwise report that "the reviewer found nothing" about code that has
 since changed. After fixing the AI reviewer's findings, test-first, the agent reviews the whole pull
@@ -91,7 +94,7 @@ your repo's `AGENTS.md` for project-specific commands.
 
 Copy the skill folders into your repo, for example under `skills/`, and point your agent at them from
 its instructions file (`AGENTS.md`, a Cursor rule, or equivalent), such as: "When shipping a ticket,
-follow `skills/ship/SKILL.md`."
+follow `skills/jordan/SKILL.md`."
 
 ### Any agent that reads Markdown skills
 
@@ -107,7 +110,7 @@ use them), so any agent that loads skills or follows referenced instructions can
    agent when subagents are supported. That agent starts or takes over the watcher:
 
    ```bash
-   skills/ship/scripts/watch-prs.sh owner/repo prs.txt
+   skills/jordan/scripts/watch-prs.sh owner/repo prs.txt
    ```
 
    `prs.txt` lists one pull-request number per line. Run the script under a monitor; each line it

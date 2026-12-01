@@ -94,10 +94,10 @@ stack, the labels the repo's conventions call for at this point, and a check run
 
 ## 5. Keep the stack true
 
-Once the stack is published, restack the way `ship` step 5 says the repo or the human chose: by
+Once the stack is published, restack the way `jordan` step 5 says the repo or the human chose: by
 merging, which keeps reviewed heads stable, or by `git rebase --onto <new base> <old base head>`
 per slice with `--force-with-lease`, which keeps each pull request's diff to its own commits.
-`ship` owns the review loop and these restacks in full. The short form:
+`jordan` owns the review loop and these restacks in full. The short form:
 
 - A review finding lands on the slice it belongs to as an ordinary commit. Then each layer above
   takes the one below, in stack order, by the chosen method, as one batch of pushes;
